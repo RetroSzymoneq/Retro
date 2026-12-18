@@ -1,0 +1,14 @@
+JAK ZBUDOWAC MOD AUTOMATYCZNIE
+
+1. Zaloz konto na https://github.com (jesli jeszcze go nie masz).
+2. Utworz nowe repozytorium (New repository).
+3. Wgraj do niego ZAWARTOSC folderu flatbedrock-esp z tego archiwum
+   (nie sam folder jako dodatkowy poziom).
+4. Otworz zakladke Actions.
+5. Wybierz workflow "Build Fabric mod" i kliknij Run workflow.
+6. Po zakonczeniu otworz zakonczone uruchomienie workflow.
+7. Na dole strony w sekcji Artifacts pobierz flatbedrock-esp-jar.
+8. Rozpakuj pobrane archiwum ZIP i skopiuj plik .jar do folderu .minecraft/mods.
+
+Mod jest przygotowany dla Minecraft 1.21.4 / Fabric / Java 21.
+Jesli kompilacja zakonczy sie bledem, otworz log zadania "Build mod".
